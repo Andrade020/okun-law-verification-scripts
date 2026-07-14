@@ -1,0 +1,5 @@
+saida/
+*.rds
+.Rhistory
+.RData
+__pycache__/
